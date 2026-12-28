@@ -38,8 +38,8 @@ export const products: Product[] = [
     category: "cakes",
     name: { es: "Pastel de Tres Leches", en: "Tres Leches Cake" },
     description: {
-      es: "Bizcocho esponjoso bañado en tres leches, con el relleno y la decoración que tú elijas.",
-      en: "Fluffy sponge cake soaked in three milks, with the filling and decoration of your choice.",
+      es: "Bizcocho esponjoso bañado en tres leches, con el relleno y la decoración que tú elijas. También en vasitos y cuadritos.",
+      en: "Fluffy sponge cake soaked in three milks, with the filling and decoration of your choice. Also in cups and squares.",
     },
     album: "TresLeches",
     startingPrice: null,

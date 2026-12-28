@@ -213,6 +213,20 @@
           "width": 1024,
           "height": 1024,
           "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAQCdASoMAAwAA4BaJbACdAC1op3g4AAA/urIo7eEFAI8wL6JZs1y3sFL782TN2t1cVP3Ub8zMFuRO8yF3hzuQSKrBGfyitCqm4tHqwKmI/F7O3dCD72+Cr6TVo9guAAAAA=="
+        },
+        {
+          "name": "04-TresLeches",
+          "src": "/images/products/TresLeches/04-TresLeches.jpg",
+          "width": 1080,
+          "height": 720,
+          "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoMAAgAA4BaJYgCdAEQdta24aAA/uu8lLmre9s6FZII6j5i8nTmvg8DkUKcwHrkFAdqO2xBOCEafluVwAA="
+        },
+        {
+          "name": "05-TresLeches",
+          "src": "/images/products/TresLeches/05-TresLeches.jpg",
+          "width": 1080,
+          "height": 982,
+          "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADwAQCdASoMAAsAA4BaJbACdADDmX2LmQAA/sp3mLLjINpReJwmK9K7xp9CbXKO03/hOBtOtTPhBcKaSB8f5h594ovyKDE4nHSdcWXnIs1Bu3r6NxvNBHdezXcQxi3b8HSrs1kAAAA="
         }
       ]
     },
