@@ -11,4 +11,9 @@ export const photoTags: Record<string, Localized> = {
   BD: { es: "Cumpleaños", en: "Birthday" },
   Fem: { es: "Para ella", en: "For her" },
   Man: { es: "Para él", en: "For him" },
+  BS: { es: "Baby shower", en: "Baby shower" },
+  Grad: { es: "Graduación", en: "Graduation" },
+  Baut: { es: "Bautizo", en: "Baptism" },
+  MD: { es: "Día de las Madres", en: "Mother's Day" },
+  Val: { es: "San Valentín", en: "Valentine's Day" },
 };

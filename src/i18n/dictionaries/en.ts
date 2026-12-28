@@ -22,27 +22,45 @@ export const en: Dictionary = {
   },
   hero: {
     eyebrow: "Homemade",
-    title: "Sweet Moments, Made with Love.",
+    title: "Sweet Moments, Made with *Love*.",
     subtitle:
       "From beautiful custom cakes to delicious homemade desserts, Nandy's Sweets & Cakes brings a little extra sweetness to every celebration.",
     primaryCta: "Explore Our Desserts",
     secondaryCta: "Request a Custom Cake",
   },
+  earliest: {
+    today: "Order today and the earliest date is {date}",
+    bigCakes: "Large cakes: {bigHours} hours' notice.",
+  },
+  occasionsBand: {
+    items: [
+      "Birthdays",
+      "Weddings",
+      "Baby showers",
+      "Graduations",
+      "Baptisms",
+      "Custom cakes",
+      "Tres leches",
+      "Chocoflan",
+      "Mosaico de gelatina",
+      "Homemade",
+    ],
+  },
   featured: {
     eyebrow: "House favorites",
-    title: "Our Desserts",
+    title: "Our *Desserts*",
     subtitle: "Handmade desserts, one by one, for your special moments.",
     viewAll: "See the full menu",
   },
   galleryTeaser: {
     eyebrow: "Our work",
-    title: "Every cake is one of a kind",
+    title: "Every cake is *one of a kind*",
     subtitle: "A peek at orders we've made, each with its own decoration and filling.",
     cta: "See the gallery",
   },
   gallery: {
     eyebrow: "Gallery",
-    title: "Our Previous Work",
+    title: "Our Previous *Work*",
     subtitle:
       "Every order is unique: different decorations, fillings and celebrations. Tap a photo to see it up close and ask for something similar.",
     filterLabel: "Filter by dessert",
@@ -68,13 +86,13 @@ export const en: Dictionary = {
   },
   customPromo: {
     eyebrow: "Made just for you",
-    title: "Celebrating something special?",
+    title: "Celebrating something *special*?",
     body: "Tell us your idea: the date, how many guests and the style you're dreaming of. We'll design your cake and send you a personalized quote.",
     cta: "Request my cake",
   },
   aboutTeaser: {
     eyebrow: "Nandy's Sweets & Cakes",
-    title: "Made with care, not mass-produced",
+    title: "Made with *care*, not mass-produced",
     body: "Every dessert is prepared with dedication, creativity and attention to detail. It's not a mass-produced dessert: it's made thinking of you and your celebration.",
     cta: "Get to know us",
   },
@@ -88,14 +106,15 @@ export const en: Dictionary = {
   },
   menuPage: {
     eyebrow: "Menu",
-    title: "Our Menu",
+    title: "Our *Menu*",
     subtitle:
       "Everything is made to order. Tap “Ask” on any dessert to check availability and price on WhatsApp.",
     jumpTo: "Jump to category",
+    allDesserts: "All our desserts",
   },
   customPage: {
     eyebrow: "Custom Cakes",
-    title: "Your cake, your way",
+    title: "Your cake, *your way*",
     subtitle:
       "Birthdays, weddings, baby showers, graduations… Tell us what you're celebrating and we'll create a one-of-a-kind cake for you.",
     stepsTitle: "How it works",
@@ -189,7 +208,7 @@ export const en: Dictionary = {
   },
   aboutPage: {
     eyebrow: "About",
-    title: "Homemade sweetness",
+    title: "Homemade *sweetness*",
     intro:
       "At Nandy's Sweets & Cakes we believe every celebration deserves a special dessert. That's why every order is prepared with care, creativity and attention to detail.",
     values: [
@@ -210,7 +229,7 @@ export const en: Dictionary = {
   },
   contactPage: {
     eyebrow: "Contact",
-    title: "Let's talk about your order",
+    title: "Let's talk about your *order*",
     subtitle: "The fastest way to reach us is on WhatsApp.",
     whatsappTitle: "WhatsApp",
     whatsappBody: "Orders, quotes and questions.",

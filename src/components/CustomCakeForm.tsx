@@ -1,11 +1,12 @@
 "use client";
 
-import { useState, useSyncExternalStore, type FormEvent, type ReactNode } from "react";
+import { useState, type FormEvent, type ReactNode } from "react";
 import { site } from "@/content/site";
 import { fill, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { deliveryTerms, mailtoLink, whatsappLink } from "@/lib/contact";
-import { earliestOrderDate, leadTimeTerms, timeSlots } from "@/lib/leadTime";
+import { earliestOrderDate, leadTimeTerms, longDate, timeSlots } from "@/lib/leadTime";
+import { useEarliestDate } from "./EarliestDate";
 import { MailIcon, WhatsAppIcon } from "./icons";
 
 type Labels = Dictionary["form"];
@@ -48,11 +49,6 @@ const to12h = (time: string) => {
   return `${h % 12 || 12}:${String(m).padStart(2, "0")} ${h < 12 ? "AM" : "PM"}`;
 };
 
-// The earliest date depends on the current time, so it's only computed in the browser, never at prerender.
-const noSubscribe = () => () => {};
-const useEarliestDate = () =>
-  useSyncExternalStore(noSubscribe, () => earliestOrderDate(), () => undefined);
-
 function validate(values: Fields, t: Labels, lang: Locale) {
   const errors: Partial<Record<FieldName, string>> = {};
   const earliest = earliestOrderDate();
@@ -68,17 +64,6 @@ function validate(values: Fields, t: Labels, lang: Locale) {
   if (!values.flavor.trim()) errors.flavor = t.errors.required;
   return errors;
 }
-
-/** "2030-06-14" -> "sábado, 14 de junio de 2030" / "Saturday, June 14, 2030". */
-const longDate = (date: string, lang: Locale) => {
-  const [y, m, d] = date.split("-").map(Number);
-  return new Date(y, m - 1, d).toLocaleDateString(lang === "es" ? "es-US" : "en-US", {
-    weekday: "long",
-    day: "numeric",
-    month: "long",
-    year: "numeric",
-  });
-};
 
 function buildMessage(values: Fields, t: Labels, lang: Locale) {
   const rows: [string, string][] = [

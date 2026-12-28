@@ -15,10 +15,19 @@ Photos are data, not code. Each folder in `public/images/products/` is one **alb
 - `NN` = order within the album (`01` is the cover). Suggest unique numbers (`01`, `02`, …).
 - Tag codes come from `src/content/photoTags.ts` and show as labels ("Cumpleaños · Para ella") on the
   photo, in the lightbox caption and in the "Quiero uno así" WhatsApp message. Current codes:
-  `BD` = Cumpleaños/Birthday, `Fem` = Para ella/For her, `Man` = Para él/For him.
-  Unknown codes are ignored — to add one (e.g. `WED`, `BS` baby shower, `XV` quinceañera), add an entry
+  `BD` = Cumpleaños/Birthday, `Fem` = Para ella/For her, `Man` = Para él/For him, `BS` = Baby shower,
+  `Grad` = Graduación, `Baut` = Bautizo/Baptism, `MD` = Día de las Madres, `Val` = San Valentín.
+  Only tag what the photo shows (a topper or clear theme), never a guess.
+  Unknown codes are ignored — to add one (e.g. `WED`, `XV` quinceañera), add an entry
   with `{ es, en }` labels. Ask the user what a new code means rather than guessing.
 - The dessert part is ignored (the folder already says it).
+
+## Before publishing a photo (public repo + public site)
+Skip or crop photos that show people (even blurred in a window), a customer's name piped on the cake, a
+street address or a different contact detail (an old flyer has an outlook.com email), or licensed characters.
+
+The home page shows each photo once: album covers (`01-…`) go on the product cards, and the next photos
+(`02-`, `03-`…) fill the hero, the gallery preview and the slideshow, so number the best ones first.
 
 ## Steps
 1. Look at what changed: `git status --short public/images` and view new images (Read tool) to confirm

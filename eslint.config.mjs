@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // QA screenshots and the headless-Chrome profile left by scripts/qa.mjs.
+    ".qa/**",
   ]),
 ]);
 

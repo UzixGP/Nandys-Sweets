@@ -36,7 +36,7 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
           {page.values.map((value, i) => (
             <li
               key={value.title}
-              className={`rounded-[2rem] p-8 text-center shadow-soft ${valueColors[i % valueColors.length]}`}
+              className={`reveal rounded-[2rem] p-8 text-center shadow-soft ${valueColors[i % valueColors.length]}`}
             >
               <h2 className="font-display text-2xl font-bold">{value.title}</h2>
               <p className="mt-3 text-cocoa-soft">{value.body}</p>

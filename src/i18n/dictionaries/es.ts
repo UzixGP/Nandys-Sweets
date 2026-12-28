@@ -20,28 +20,47 @@ export const es = {
   },
   hero: {
     eyebrow: "Hechos en casa",
-    title: "Momentos dulces, hechos con amor.",
+    title: "Momentos dulces, hechos con *amor*.",
     subtitle:
       "Desde hermosos pasteles personalizados hasta deliciosos postres caseros, Nandy's Sweets & Cakes le pone un toque extra de dulzura a cada celebración.",
     primaryCta: "Explorar Postres",
     secondaryCta: "Pastel Personalizado",
   },
+  earliest: {
+    today: "Si pides hoy, la fecha más próxima es el {date}",
+    bigCakes: "Pasteles grandes: {bigHours} horas de anticipación.",
+  },
+  // Words in the cocoa band under the hero: occasions and desserts the site and its photos already show.
+  occasionsBand: {
+    items: [
+      "Cumpleaños",
+      "Bodas",
+      "Baby showers",
+      "Graduaciones",
+      "Bautizos",
+      "Pasteles personalizados",
+      "Tres leches",
+      "Chocoflan",
+      "Mosaico de gelatina",
+      "Hechos en casa",
+    ],
+  },
   featured: {
     eyebrow: "Favoritos de la casa",
-    title: "Nuestros Postres",
+    title: "Nuestros *Postres*",
     subtitle: "Postres hechos a mano, uno a uno, para tus momentos especiales.",
     viewAll: "Ver todo el menú",
   },
   galleryTeaser: {
     eyebrow: "Nuestros trabajos",
-    title: "Cada pastel es único",
+    title: "Cada pastel es *único*",
     subtitle:
       "Un vistazo a pedidos que hemos preparado: cada uno con su propia decoración y relleno.",
     cta: "Ver la galería",
   },
   gallery: {
     eyebrow: "Galería",
-    title: "Nuestros Trabajos",
+    title: "Nuestros *Trabajos*",
     subtitle:
       "Cada pedido es único: diferentes decoraciones, rellenos y celebraciones. Toca una foto para verla en grande y pedir algo parecido.",
     filterLabel: "Filtrar por postre",
@@ -67,13 +86,13 @@ export const es = {
   },
   customPromo: {
     eyebrow: "Hecho a tu medida",
-    title: "¿Celebras algo especial?",
+    title: "¿Celebras algo *especial*?",
     body: "Cuéntanos tu idea: la fecha, cuántas personas y el estilo que sueñas. Diseñamos tu pastel y te enviamos una cotización personalizada.",
     cta: "Solicitar mi pastel",
   },
   aboutTeaser: {
     eyebrow: "Nandy's Sweets & Cakes",
-    title: "Hecho con cariño, no en producción",
+    title: "Hecho con *cariño*, no en producción",
     body: "Cada postre se prepara con dedicación, creatividad y atención al detalle. No es un postre en producción masiva: es algo hecho pensando en ti y en tu celebración.",
     cta: "Conócenos",
   },
@@ -87,14 +106,15 @@ export const es = {
   },
   menuPage: {
     eyebrow: "Menú",
-    title: "Nuestro Menú",
+    title: "Nuestro *Menú*",
     subtitle:
       "Todo se prepara por encargo. Toca “Preguntar” en cualquier postre para consultar disponibilidad y precio por WhatsApp.",
     jumpTo: "Ir a categoría",
+    allDesserts: "Todos nuestros postres",
   },
   customPage: {
     eyebrow: "Pasteles Personalizados",
-    title: "Tu pastel, a tu manera",
+    title: "Tu pastel, *a tu manera*",
     subtitle:
       "Cumpleaños, bodas, baby showers, graduaciones… Cuéntanos qué celebras y creamos un pastel único para ti.",
     stepsTitle: "¿Cómo funciona?",
@@ -188,7 +208,7 @@ export const es = {
   },
   aboutPage: {
     eyebrow: "Nosotros",
-    title: "Dulzura hecha en casa",
+    title: "Dulzura hecha en *casa*",
     intro:
       "En Nandy's Sweets & Cakes creemos que cada celebración merece un postre especial. Por eso cada pedido se prepara con cuidado, creatividad y atención al detalle.",
     values: [
@@ -209,7 +229,7 @@ export const es = {
   },
   contactPage: {
     eyebrow: "Contacto",
-    title: "Hablemos de tu pedido",
+    title: "Hablemos de tu *pedido*",
     subtitle: "La forma más rápida de comunicarte con nosotros es por WhatsApp.",
     whatsappTitle: "WhatsApp",
     whatsappBody: "Pedidos, cotizaciones y preguntas.",

@@ -13,6 +13,19 @@ const base = {
   viewBox: "0 0 24 24",
 } as const;
 
+export const HeartIcon = (props: IconProps) => (
+  <svg {...base} fill="currentColor" stroke="none" {...props}>
+    <path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.2 3.2 4 7.1 4c2.1 0 3.7 1.1 4.9 2.8C13.2 5.1 14.8 4 16.9 4c3.9 0 6.2 4.2 4.7 7.7C19.5 16.4 12 21 12 21z" />
+  </svg>
+);
+
+export const CalendarIcon = (props: IconProps) => (
+  <svg {...base} {...props}>
+    <rect x="3" y="5" width="18" height="16" rx="3" />
+    <path d="M3 10h18M8 3v4M16 3v4" />
+  </svg>
+);
+
 export const MenuIcon = (props: IconProps) => (
   <svg {...base} {...props}>
     <path d="M3 6h18M3 12h12M3 18h18" />

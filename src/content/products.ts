@@ -19,6 +19,21 @@ export type Product = {
 // TODO(Nandy): confirm descriptions and starting prices, and add more desserts as albums grow.
 export const products: Product[] = [
   {
+    // Album photos come from the bakery's Instagram (Dec 2025 – Oct 2026). Occasions in the description
+    // are the ones those photos show.
+    slug: "pasteles-personalizados",
+    category: "cakes",
+    name: { es: "Pasteles Personalizados", en: "Custom Cakes" },
+    description: {
+      es: "Decorados a tu gusto para cumpleaños, baby showers, graduaciones, bautizos y más.",
+      en: "Decorated your way for birthdays, baby showers, graduations, baptisms and more.",
+    },
+    album: "Pasteles",
+    startingPrice: null,
+    bg: "lavender",
+    inquiry: "custom",
+  },
+  {
     slug: "tres-leches",
     category: "cakes",
     name: { es: "Pastel de Tres Leches", en: "Tres Leches Cake" },
@@ -31,6 +46,20 @@ export const products: Product[] = [
     featured: true,
     bg: "pink",
     inquiry: "custom",
+  },
+  {
+    // From the bakery's Instagram post of 2026-02-17. TODO(Nandy): confirm it's on the menu.
+    slug: "volteado-de-pina",
+    category: "cakes",
+    name: { es: "Pastel Volteado de Piña", en: "Pineapple Upside-Down Cake" },
+    description: {
+      es: "Bizcocho suave con piña caramelizada y cerezas.",
+      en: "Soft cake topped with caramelized pineapple and cherries.",
+    },
+    album: "VolteadoDePina",
+    startingPrice: null,
+    bg: "yellow",
+    inquiry: "whatsapp",
   },
   {
     slug: "chocoflan",
@@ -71,3 +100,23 @@ export const activeCategories = categories
     products: products.filter((p) => p.category === category.id),
   }))
   .filter((c) => c.products.length > 0);
+
+const OTHER = "other-desserts";
+
+/**
+ * Sections of the menu page. A category with two or more desserts gets its own section; categories with a
+ * single dessert share one "Otros Postres" section at the end, so no heading just repeats the one card
+ * under it ("Chocoflan" above the Chocoflan card). Empty when no category has two desserts yet: the menu
+ * is then one grid without headings.
+ */
+export const menuSections = (() => {
+  const multi = activeCategories.filter((c) => c.products.length > 1);
+  const singles = activeCategories.filter((c) => c.products.length === 1).flatMap((c) => c.products);
+  if (!multi.length || !singles.length) return multi;
+  const other = categories.find((c) => c.id === OTHER) ?? activeCategories[0];
+  const otherProducts = multi.find((c) => c.id === OTHER)?.products ?? [];
+  return [
+    ...multi.filter((c) => c.id !== OTHER),
+    { ...other, id: OTHER, products: [...otherProducts, ...singles] },
+  ];
+})();

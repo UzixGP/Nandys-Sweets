@@ -3,8 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { GalleryView } from "@/components/GalleryView";
 import { PageHero } from "@/components/PageHero";
-import { Scallop, buttonClass } from "@/components/ui";
-import { hasLocale, localePath } from "@/i18n/config";
+import { Accented, Scallop, buttonClass } from "@/components/ui";
+import { hasLocale, localePath, plain } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/gallery">): Promise<Metadata> {
@@ -12,7 +12,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/gallery">)
   if (!hasLocale(lang)) return {};
   const dict = await getDictionary(lang);
   return {
-    title: dict.gallery.title,
+    title: plain(dict.gallery.title),
     description: dict.gallery.subtitle,
     alternates: {
       canonical: `/${lang}/gallery`,
@@ -40,7 +40,9 @@ export default async function GalleryPage({ params }: PageProps<"/[lang]/gallery
         <GalleryView lang={lang} labels={dict.gallery} />
 
         <div className="mx-auto mt-20 max-w-2xl rounded-[2rem] bg-yellow p-8 text-center shadow-soft sm:p-10">
-          <h2 className="font-display text-3xl font-bold tracking-tight">{dict.customPromo.title}</h2>
+          <h2 className="font-display text-3xl font-bold tracking-tight">
+            <Accented text={dict.customPromo.title} />
+          </h2>
           <p className="mt-3 text-cocoa-soft">{dict.customPromo.body}</p>
           <Link href={localePath(lang, "/custom-cakes")} className={buttonClass("solid", "mt-6")}>
             {dict.customPromo.cta}

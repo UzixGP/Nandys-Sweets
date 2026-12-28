@@ -3,8 +3,8 @@ import { notFound } from "next/navigation";
 import { PageHero } from "@/components/PageHero";
 import { ProductGrid } from "@/components/ProductGrid";
 import { Scallop } from "@/components/ui";
-import { activeCategories } from "@/content/products";
-import { hasLocale } from "@/i18n/config";
+import { activeCategories, menuSections } from "@/content/products";
+import { hasLocale, plain } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/menu">): Promise<Metadata> {
@@ -12,7 +12,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/menu">): P
   if (!hasLocale(lang)) return {};
   const dict = await getDictionary(lang);
   return {
-    title: dict.menuPage.title,
+    title: plain(dict.menuPage.title),
     description: dict.menuPage.subtitle,
     alternates: { canonical: `/${lang}/menu`, languages: { es: "/es/menu", en: "/en/menu" } },
   };
@@ -31,14 +31,39 @@ export default async function MenuPage({ params }: PageProps<"/[lang]/menu">) {
   if (!hasLocale(lang)) notFound();
   const dict = await getDictionary(lang);
 
+  const hero = (
+    <PageHero
+      eyebrow={dict.menuPage.eyebrow}
+      title={dict.menuPage.title}
+      subtitle={dict.menuPage.subtitle}
+      bg="bg-pink"
+    />
+  );
+
+  // Until a category has two or more desserts, headings would only repeat the card names, so the menu is
+  // one grid (see menuSections).
+  if (!menuSections.length) {
+    return (
+      <>
+        {hero}
+        <Scallop from="text-pink" to="bg-cream" />
+        <section aria-labelledby="all-desserts" className="bg-cream px-4 py-14 sm:px-6 md:py-20">
+          <h2 id="all-desserts" className="sr-only">
+            {dict.menuPage.allDesserts}
+          </h2>
+          <ProductGrid
+            products={activeCategories.flatMap((c) => c.products)}
+            lang={lang}
+            labels={dict.product}
+          />
+        </section>
+      </>
+    );
+  }
+
   return (
     <>
-      <PageHero
-        eyebrow={dict.menuPage.eyebrow}
-        title={dict.menuPage.title}
-        subtitle={dict.menuPage.subtitle}
-        bg="bg-pink"
-      />
+      {hero}
 
       {/* Category chips */}
       <nav
@@ -46,7 +71,7 @@ export default async function MenuPage({ params }: PageProps<"/[lang]/menu">) {
         className="sticky top-20 z-30 border-y border-cocoa/10 bg-cream/95 backdrop-blur"
       >
         <ul className="mx-auto flex max-w-7xl gap-2 overflow-x-auto px-4 py-3 sm:justify-center sm:px-6">
-          {activeCategories.map((category) => (
+          {menuSections.map((category) => (
             <li key={category.id} className="shrink-0">
               <a
                 href={`#${category.id}`}
@@ -59,10 +84,10 @@ export default async function MenuPage({ params }: PageProps<"/[lang]/menu">) {
         </ul>
       </nav>
 
-      {activeCategories.map((category, i) => {
+      {menuSections.map((category, i) => {
         const style = sectionStyles[i % sectionStyles.length];
         const next = sectionStyles[(i + 1) % sectionStyles.length];
-        const isLast = i === activeCategories.length - 1;
+        const isLast = i === menuSections.length - 1;
         return (
           <div key={category.id}>
             <section

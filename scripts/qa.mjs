@@ -90,20 +90,38 @@ const send = (method, params = {}) =>
   });
 const js = async (expression) =>
   (await send("Runtime.evaluate", { expression, awaitPromise: true, returnByValue: true })).result?.result?.value;
-const viewport = (width, height, mobile) =>
-  send("Emulation.setDeviceMetricsOverride", { width, height, deviceScaleFactor: 1, mobile });
+let screen = { width: 1280, height: 900, mobile: false };
+const viewport = (width, height, mobile) => {
+  screen = { width, height, mobile };
+  return send("Emulation.setDeviceMetricsOverride", { width, height, deviceScaleFactor: 1, mobile });
+};
 const go = async (p) => {
   await send("Page.navigate", { url: BASE + p });
   await sleep(2500);
 };
+// Full-page screenshot. The window is stretched to the page's full height first, so everything is "in view"
+// and the scroll-driven fade-ins (.reveal) have finished; otherwise content below the fold would be blank.
 const shot = async (name) => {
   const height = await js("document.documentElement.scrollHeight");
   const width = await js("document.documentElement.clientWidth");
+  await send("Emulation.setDeviceMetricsOverride", { ...screen, height, deviceScaleFactor: 1 });
+  await sleep(500);
+  const hidden = await js(
+    "[...document.querySelectorAll('.reveal')].filter(e => Number(getComputedStyle(e).opacity) < 0.99).length",
+  );
+  check(hidden === 0, `fade-in content is fully visible once in view: ${name}`, `${hidden} still faded`);
   const { result } = await send("Page.captureScreenshot", {
     format: "png", captureBeyondViewport: true, clip: { x: 0, y: 0, width, height, scale: 1 },
   });
   await writeFile(path.join(OUT, `${name}.png`), Buffer.from(result.data, "base64"));
+  await viewport(screen.width, screen.height, screen.mobile);
 };
+// Heading accents are written "*word*" in the dictionaries; the markers must never reach the page.
+const noAsterisks = async (p) =>
+  check(
+    !(await js("document.title.includes('*') || document.querySelector('main').innerText.includes('*')")),
+    `no accent markers (*) leak into the text: ${p}`,
+  );
 // Sets a React-controlled input/select's value the way a user would (selects only react to "change").
 const setValue = (id, value) =>
   js(`(() => { const el = document.getElementById(${JSON.stringify(id)});
@@ -131,9 +149,51 @@ for (const p of ["/es", "/es/menu", "/es/gallery", "/es/custom-cakes", "/es/cont
   await go(p);
   const [scroll, client] = await js("[document.documentElement.scrollWidth, document.documentElement.clientWidth]");
   check(scroll <= client, `no horizontal scroll at 375px: ${p}`, `${scroll} vs ${client}`);
+  await noAsterisks(p);
   await shot(`mobile${p.replaceAll("/", "-")}`);
   await collectCsp(p);
 }
+
+// Home page: occasions band, earliest-date badge, script accent, and no photo shown twice.
+await go("/es");
+check((await js("document.querySelectorAll('.marquee-track li').length")) >= 3, "occasions band on the home page");
+// The band must follow the page's scrolling (it froze once when a wrapper became its scroll container).
+const bandShift = await js(`(async () => {
+  const track = document.querySelector('.marquee-track');
+  const at = async (y) => { scrollTo(0, y); await new Promise(r => setTimeout(r, 300)); return getComputedStyle(track).transform; };
+  const top = track.getBoundingClientRect().top + scrollY;
+  const a = await at(Math.max(0, top - innerHeight + 50)), b = await at(top);
+  scrollTo(0, 0);
+  return [a, b];
+})()`);
+check(
+  bandShift[0] !== bandShift[1],
+  "occasions band slides as the page scrolls",
+  bandShift.join(" → "),
+);
+const badgeDate = await js("document.querySelector('[data-earliest]')?.dataset.earliest || ''");
+const badgeText = await js("document.querySelector('[data-earliest]')?.innerText || ''");
+check(/^\d{4}-\d{2}-\d{2}$/.test(badgeDate) && /\d/.test(badgeText), "earliest-date badge shows a date", badgeText.split("\n")[0]);
+check(
+  /Dancing/.test(await js("getComputedStyle(document.querySelector('h1 .accent')).fontFamily")),
+  "hero accent word uses the script font",
+);
+const homePhotos = await js(`[...document.querySelectorAll('main img')]
+  .filter(img => !img.closest('div[aria-hidden].pointer-events-none'))
+  .map(img => new URL(img.currentSrc || img.src, location.href).searchParams.get('url') || img.src)`);
+check(
+  homePhotos.length > 0 && new Set(homePhotos).size === homePhotos.length,
+  "home page shows each photo once (hero, cards, gallery preview)",
+  `${homePhotos.length} photos, ${new Set(homePhotos).size} unique`,
+);
+
+// Menu: no section heading that just repeats a dessert card's name.
+await go("/es/menu");
+const repeated = await js(`(() => {
+  const cards = new Set([...document.querySelectorAll('main article h3')].map(h => h.textContent.trim()));
+  return [...document.querySelectorAll('main h2')].map(h => h.textContent.trim()).filter(t => cards.has(t));
+})()`);
+check(repeated.length === 0, "menu headings don't repeat dessert names", repeated.join(", "));
 
 // Custom-cake form.
 await go("/es/custom-cakes");
@@ -153,6 +213,7 @@ check(
 );
 const minDate = await js("document.getElementById('cake-date').min");
 check(/^\d{4}-\d{2}-\d{2}$/.test(minDate), "date picker has an earliest date", minDate);
+check(minDate === badgeDate, "home badge and form agree on the earliest date", `${badgeDate} vs ${minDate}`);
 await setValue("cake-date", new Date().toISOString().slice(0, 10));
 await submit();
 check(

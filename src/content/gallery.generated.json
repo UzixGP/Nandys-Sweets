@@ -9,6 +9,27 @@
           "width": 1039,
           "height": 1513,
           "blurDataURL": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABQBACdASoMABEAPu1iqU2ppaOiMAgBMB2JbACdMoRwAc+9CPoArsdydRoAAP7nkBlhjuInmQJtjIgSY+7RSnlXOnASPkknMFyvQhDexYrJ4lhy7jaACAJ72QoqImyJZuZ/Clz6Yziaxz8Ux1/CyVsohFR4Xk3Nxx25+EqhXYzwAA=="
+        },
+        {
+          "name": "02-Chocoflan",
+          "src": "/images/products/Chocoflan/02-Chocoflan.jpg",
+          "width": 1080,
+          "height": 1427,
+          "blurDataURL": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADQAQCdASoMABAAA4BaJbACdACUjVttwADNNDuAQ6notKHVwRFHJ6OfijsNjIz7a5gE/L8ShfVl9vThmj1CXavhvnaOoaNcGRLPHeTI8iGN8VYNgFlNuT5Ca88JJNwt4cBy0TmXnlcY0ozWhQAAAA=="
+        },
+        {
+          "name": "03-Chocoflan",
+          "src": "/images/products/Chocoflan/03-Chocoflan.jpg",
+          "width": 1080,
+          "height": 1440,
+          "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwAgCdASoMABAAA4BaJbACdAELZQYe7HhWAAD+8enDLwG/NcMPhwOKNfv7S5TLMmyP49jVaQ6yNx2lGnhSv1ohxh2caVdJoSka/5G/A4E5Pd1Q6t+fAa+ChDZbjWZ62noAAA=="
+        },
+        {
+          "name": "04-Chocoflan",
+          "src": "/images/products/Chocoflan/04-Chocoflan.jpg",
+          "width": 1024,
+          "height": 1024,
+          "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAQCdASoMAAwAA4BaJbACdAEPDHTE+VAA/vBB+I95gkEhYcKypI9QMz99RikbLNql4hwo49cSfVVFXPmla7aSl7F97iXnLjt+Yiv2sslqzzPRZR5eQd+8cYy6CV7CpWXLkANJ4tBQAA=="
         }
       ]
     },
@@ -21,6 +42,144 @@
           "width": 1039,
           "height": 1513,
           "blurDataURL": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADwAwCdASoMABEAPu1iqU2ppaOiMAgBMB2JagCdMoADUd2kqWRf34ggAP7nIa5LueBUiXpYebGrmhpn5Ndg8+dUbsy5mbscAf4ys+0zfRlZ9/kXUerl4R7X4jVhlLHVqm7r9Hd/CcorlWe74SYelzPAAAA="
+        },
+        {
+          "name": "02-Mosaico",
+          "src": "/images/products/Mosaico/02-Mosaico.jpg",
+          "width": 1080,
+          "height": 1440,
+          "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoMABAAA4BaJaACdAEQ+2hvikAA/vB4b4LH3UNgTp6Wfaw0q80AiMFkSMc+7Ix+RDVSVnjLg2YXpjbWFzGsTTnA7Th52YOM4qF2QBDlsD91ggAA"
+        },
+        {
+          "name": "03-Mosaico",
+          "src": "/images/products/Mosaico/03-Mosaico.jpg",
+          "width": 1080,
+          "height": 1440,
+          "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoMABAAA4BaJYgCdADhHd2g6y+AAPn2vR///bRzhl3wFLORzO6wcR6B5/E6dhTk2Vdp7Y7ekAY2Lr7vA7P5oMRfJNeBgkNZy8rAmnChNIYAAA=="
+        }
+      ]
+    },
+    {
+      "folder": "Pasteles",
+      "images": [
+        {
+          "name": "01-BD_Pasteles",
+          "src": "/images/products/Pasteles/01-BD_Pasteles.jpg",
+          "width": 1080,
+          "height": 1440,
+          "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAABwAgCdASoMABAAA4BaJaACsAYt9bPRAPObjeQAAP7e3y5Q4j02kkWarz3JIjQHMypmPMEEkZdO/M3eKavlub740RbeuAnIKE0RyiBruwAAAA=="
+        },
+        {
+          "name": "02-Pasteles",
+          "src": "/images/products/Pasteles/02-Pasteles.jpg",
+          "width": 1080,
+          "height": 1440,
+          "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoMABAAA4BaJbACdADdp0q1MkisAAD+11yPzIjlg2QDr6HOgIwyU3nMXsW7wWCL7+k5iXVGjvAzeP1cRAkqkvRYlfstrSjQPrkgQavky+h9v1QAAAA="
+        },
+        {
+          "name": "03-BS_Pasteles",
+          "src": "/images/products/Pasteles/03-BS_Pasteles.jpg",
+          "width": 1080,
+          "height": 1100,
+          "blurDataURL": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoMAAwAA4BaJQBOgCFnca4XkAD+9z2Ry5c5lWCN7Q7GuTCNC05h4oot8DOFsF0pb/ZUmZFYLDGz9AAA"
+        },
+        {
+          "name": "04-Grad_Pasteles",
+          "src": "/images/products/Pasteles/04-Grad_Pasteles.jpg",
+          "width": 1080,
+          "height": 1440,
+          "blurDataURL": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACQAgCdASoMABAAA4BaJaACdH8AgrzBX9dCf4TKGAD+7gxFchQbYn42jhAytI6HM0nF3YAOONcFslYcrL3Mg3+7UtMrNcsZhRkyMl0yxmOwJmQ1jWdI0pzo5g9fxLhufcJTN08DDE/4LoAA"
+        },
+        {
+          "name": "05-Pasteles",
+          "src": "/images/products/Pasteles/05-Pasteles.jpg",
+          "width": 1448,
+          "height": 1931,
+          "blurDataURL": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoMABAAA4BaJYwC7AEfUmoKLBoA/vA9SykJX4aYcVha8R4+majbpf6hTmYISBBG/V3i/3ojTFBDcMAA"
+        },
+        {
+          "name": "06-BD_Pasteles",
+          "src": "/images/products/Pasteles/06-BD_Pasteles.jpg",
+          "width": 1080,
+          "height": 1350,
+          "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoMAA8AA4BaJZACdAEOem/k8QAA/vOjNT08594iy3qoHREvdaLBrm/nXgY3iaqxkMwv5zKCYXwfUmwuvqaVNwdZ0dlRQABkgAA="
+        },
+        {
+          "name": "07-MD_BD_Pasteles",
+          "src": "/images/products/Pasteles/07-MD_BD_Pasteles.jpg",
+          "width": 1024,
+          "height": 1024,
+          "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAQCdASoMAAwAA4BaJQBOgCPOQ4vAAP7v/J5tw9T+O7ypxxt2OQd7eBGd8/C1f2dCU4hTyz9Sg5f6y5esozK0E019AAAA"
+        },
+        {
+          "name": "08-Baut_Pasteles",
+          "src": "/images/products/Pasteles/08-Baut_Pasteles.jpg",
+          "width": 1080,
+          "height": 1440,
+          "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoMABAAA4BaJZQAAhbl3408AAD+YK2vF94/F5sHhVu9C2iaoaTIcAAnCT627ItJhgj0AJt5fC/UlruCuEl4bcAgmtecuwjROMPIAA=="
+        },
+        {
+          "name": "09-BD_Pasteles",
+          "src": "/images/products/Pasteles/09-BD_Pasteles.jpg",
+          "width": 1080,
+          "height": 1440,
+          "blurDataURL": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAwAgCdASoMABAAA4BaJbACdAEUgOoENVywmAD+4XgcaLZtQdA4/uqdm33sR0X3v8Yuw3VNxgHSFiOzhUimy/UEx23oy81ZN/xCnJvjPJ6OhVrn2pfs1JjJ/ydsJSylO5+JQAAA"
+        },
+        {
+          "name": "10-BD_Pasteles",
+          "src": "/images/products/Pasteles/10-BD_Pasteles.jpg",
+          "width": 1080,
+          "height": 1440,
+          "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoMABAAA4BaJZACdAD1PQQm4jAAAPzY+JWRJcdzUbYY26yo5hgN4wPef+ymdMA9+mnSpAArz0Isx+0uei5FI9gR3CA2Ta8WWR0An+F+rNJZzQAA"
+        },
+        {
+          "name": "11-Val_Pasteles",
+          "src": "/images/products/Pasteles/11-Val_Pasteles.jpg",
+          "width": 1080,
+          "height": 1440,
+          "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoMABAAA4BaJZgCdADWrAEq5wAA/vfxbgSOfAaoMvlb95QnRQMA1gqqtkcZDz1Tbm6wETIEo/8cwwb+Ez4uS17FjPyMsEjvGCWP04Uy/0jAAA=="
+        },
+        {
+          "name": "12-BS_Pasteles",
+          "src": "/images/products/Pasteles/12-BS_Pasteles.jpg",
+          "width": 1080,
+          "height": 1350,
+          "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoMAA8AA4BaJaACdH8AGBa5m+QAAP7uS8NFSGo2QkBuW5vLD1Akz3XvrIczibDnEaNjDDv9oLZHNRYFGgVTOK27Z6neeAAA"
+        },
+        {
+          "name": "13-Pasteles",
+          "src": "/images/products/Pasteles/13-Pasteles.jpg",
+          "width": 1080,
+          "height": 1440,
+          "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoMABAAA4BaJYgCdADc+6NDYNUAAP7thNOUjrQxaPI021QlO7croQTTEMKC5zRIMi/hkWOHiYi1hSHLBm8KYipwQ11m3Ctpuxt0Yz1AAAA="
+        },
+        {
+          "name": "14-BD_Pasteles",
+          "src": "/images/products/Pasteles/14-BD_Pasteles.jpg",
+          "width": 1080,
+          "height": 1341,
+          "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAwAgCdASoMAA8AA4BaJbACdAEDfpEd38z+MAD+1OFJe0YbIAWNvT6Luao6xHTp2/5f/1vSoXTuWp0Y+muyrOb6tN/YmN6amRAOFKHgAAA="
+        },
+        {
+          "name": "15-BD_Pasteles",
+          "src": "/images/products/Pasteles/15-BD_Pasteles.jpg",
+          "width": 1080,
+          "height": 1440,
+          "blurDataURL": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQAgCdASoMABAAA4BaJQBOgB6HUntih7qQAP7T20DCgxHXkNwGabPxzHSKMFl/o0wnKD7aQxeUAtex+ElW4DoMi9ucBiersJZKe3qbnBiNd4bB2oOBawzcMADVGi1ybsQNgAAA"
+        },
+        {
+          "name": "16-BD_Pasteles",
+          "src": "/images/products/Pasteles/16-BD_Pasteles.jpg",
+          "width": 1080,
+          "height": 1440,
+          "blurDataURL": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoMABAAA4BaJQAAXOntdI/NAAD+8dBIpcUL4sDUE/NpefhqBhB22d+n2yCgSYZoU918abX4AAA="
+        },
+        {
+          "name": "17-BD_Pasteles",
+          "src": "/images/products/Pasteles/17-BD_Pasteles.jpg",
+          "width": 1080,
+          "height": 1240,
+          "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAQCdASoMAA4AA4BaJQBOgBuPDyoAAP6yAUBC+RrD6oIDV+j7mcOXq1MHm+gnFmV4G+qxhRGzrK+IMk6OZBlOxgz/Ay9AZhfEAA=="
         }
       ]
     },
@@ -40,6 +199,32 @@
           "width": 1086,
           "height": 1448,
           "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoMABAAA4BaJbACdAEKpCX+UHAAAP7v37MbuVnHqldQ+aut0fRn1HvO7Y/s5t0Xzd/mRXOCnJ9q3HmUHcATMHaqcXwfMfKdQXmLjFmLfAA="
+        },
+        {
+          "name": "02-TresLeches",
+          "src": "/images/products/TresLeches/02-TresLeches.jpg",
+          "width": 1080,
+          "height": 1440,
+          "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABQAgCdASoMABAAA4BaJbACdGaAAuA6mMFM78AA/fyBOVufMgtu7LhMJIs8QeBGF7P6hOn+AnZNZV8np8mY5nAOrLvhiR6Prk/Oye38ZmBRqFn6ae2c38eVeNX/OGK3a4nUe6Ii+wTYAA=="
+        },
+        {
+          "name": "03-BD_TresLeches",
+          "src": "/images/products/TresLeches/03-BD_TresLeches.jpg",
+          "width": 1024,
+          "height": 1024,
+          "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAQCdASoMAAwAA4BaJbACdAC1op3g4AAA/urIo7eEFAI8wL6JZs1y3sFL782TN2t1cVP3Ub8zMFuRO8yF3hzuQSKrBGfyitCqm4tHqwKmI/F7O3dCD72+Cr6TVo9guAAAAA=="
+        }
+      ]
+    },
+    {
+      "folder": "VolteadoDePina",
+      "images": [
+        {
+          "name": "01-VolteadoDePina",
+          "src": "/images/products/VolteadoDePina/01-VolteadoDePina.jpg",
+          "width": 1080,
+          "height": 1440,
+          "blurDataURL": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAwAgCdASoMABAAA4BaJbACdAED9zk2/PoM4AD+6xedKnira9RSQLPDFpBsho+busYZ8r34X8YXtaSqX3eXMFjgDjZj6vldF9yro3IJc2/TTami5JTqa5t6xTTdbbu3qiWNkAAA"
         }
       ]
     }

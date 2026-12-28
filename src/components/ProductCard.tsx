@@ -42,7 +42,7 @@ export function ProductCard({ product, lang, labels }: Props) {
     );
 
   return (
-    <article className="group mx-auto flex w-full max-w-sm flex-col items-center text-center">
+    <article className="group reveal mx-auto flex w-full max-w-sm flex-col items-center text-center">
       <div
         className={`relative aspect-[3/4] w-full overflow-hidden rounded-[2rem] shadow-soft ring-4 ring-cream transition duration-300 group-hover:-translate-y-1 group-hover:shadow-lift ${pastelBg[product.bg]}`}
       >

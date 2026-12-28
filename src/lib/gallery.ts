@@ -53,6 +53,16 @@ export const albumFor = (product: Product) =>
 
 export const coverFor = (product: Product) => albumFor(product)?.images[0];
 
+/** True for the first photo of an album that a product uses as its card cover. */
+const isCover = (album: Album, image: GalleryImage) =>
+  album.images[0] === image && products.some((p) => p.album === album.id);
+
+/**
+ * Photos that aren't a product's card cover, round-robin across albums. The home page uses these for the
+ * hero, the gallery preview and the slideshow, so the covers already shown on the cards don't repeat.
+ */
+export const extraPhotos = () => mixedPhotos(Infinity).filter((p) => !isCover(p.album, p.image));
+
 /** Round-robin across albums so a preview shows variety instead of one album's photos. */
 export function mixedPhotos(limit: number) {
   const out: { image: GalleryImage; album: Album }[] = [];

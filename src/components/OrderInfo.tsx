@@ -27,7 +27,7 @@ export function OrderInfo({
       <h3 className="text-center font-display text-3xl font-bold tracking-tight">{labels.title}</h3>
       <ul className="mt-6 grid gap-4 sm:grid-cols-2">
         {cards.map((card) => (
-          <li key={card.title} className={`rounded-[1.5rem] p-6 text-center shadow-soft ${card.bg}`}>
+          <li key={card.title} className={`reveal rounded-[1.5rem] p-6 text-center shadow-soft ${card.bg}`}>
             <p aria-hidden className="text-3xl">
               {card.icon}
             </p>

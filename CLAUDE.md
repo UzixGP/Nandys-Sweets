@@ -17,6 +17,12 @@ or email. There is no checkout, no online payment, no backend and no database. D
   `bg-lavender`, `text-cocoa`…). Fonts: Fredoka (`font-display`) + Nunito. Rounded cards, soft shadows,
   scalloped `<Scallop>` edges between alternating pastel sections. UI inspired by crumblcookies.com.
 - Pages: home, `menu`, `gallery`, `custom-cakes` (inquiry form), `about`, `contact`.
+- Headings mark one handwritten accent word with asterisks in the dictionaries (`"hechos con *amor*"`),
+  rendered by `<Accented>` in Dancing Script + `text-berry`; use `plain()` where only text fits (`<title>`).
+- Motion is scroll-driven CSS only (`.reveal` fade-ups, `.marquee-track` band in `globals.css`): it never
+  moves on its own, and it is off for reduced motion and in browsers without `animation-timeline`.
+- The menu groups desserts by category only where a category has 2+ desserts (`menuSections` in
+  `products.ts`); single ones share "Otros Postres", so no heading just repeats a card's name.
 
 ## Where things live (edit here, not in components)
 | What | File |

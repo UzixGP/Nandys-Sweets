@@ -1,4 +1,4 @@
-import { Eyebrow } from "./ui";
+import { Accented, Eyebrow } from "./ui";
 
 /** Title band at the top of inner pages. */
 export function PageHero({
@@ -19,7 +19,7 @@ export function PageHero({
       <div className="relative mx-auto max-w-3xl">
         <Eyebrow>{eyebrow}</Eyebrow>
         <h1 className="mt-5 font-display text-5xl font-bold tracking-tight text-balance sm:text-6xl">
-          {title}
+          <Accented text={title} />
         </h1>
         {subtitle && <p className="mx-auto mt-5 max-w-2xl text-lg text-cocoa-soft">{subtitle}</p>}
       </div>

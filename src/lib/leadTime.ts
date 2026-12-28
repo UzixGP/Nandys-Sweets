@@ -1,4 +1,5 @@
 import { site } from "@/content/site";
+import type { Locale } from "@/i18n/config";
 
 /**
  * Earliest pickup/delivery date (YYYY-MM-DD) for an order placed now, in the bakery's time zone:
@@ -20,6 +21,20 @@ export function earliestOrderDate(now = new Date()) {
   return new Date(Date.UTC(get("year"), get("month") - 1, get("day") + daysAhead))
     .toISOString()
     .slice(0, 10);
+}
+
+/**
+ * "2026-12-24" -> "jueves, 24 de diciembre de 2026" / "Thursday, December 24, 2026".
+ * Pass withYear: false for the short form ("jueves, 24 de diciembre").
+ */
+export function longDate(date: string, lang: Locale, { withYear = true } = {}) {
+  const [y, m, d] = date.split("-").map(Number);
+  return new Date(y, m - 1, d).toLocaleDateString(lang === "es" ? "es-US" : "en-US", {
+    weekday: "long",
+    day: "numeric",
+    month: "long",
+    ...(withYear && { year: "numeric" }),
+  });
 }
 
 /** Pickup/delivery time options as 24h "HH:MM" strings, e.g. ["08:00", "08:30", …, "20:00"]. */

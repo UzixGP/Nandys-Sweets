@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Fredoka, Nunito } from "next/font/google";
+import { Dancing_Script, Fredoka, Nunito } from "next/font/google";
 import { notFound } from "next/navigation";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 import { Footer } from "@/components/Footer";
@@ -19,6 +19,13 @@ const fredoka = Fredoka({
 const nunito = Nunito({
   variable: "--font-nunito",
   subsets: ["latin"],
+});
+
+// Handwritten accent words in headings (".accent"). Self-hosted by next/font, so the CSP stays 'self'.
+const dancingScript = Dancing_Script({
+  variable: "--font-dancing",
+  subsets: ["latin"],
+  weight: ["700"],
 });
 
 export function generateStaticParams() {
@@ -87,7 +94,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
   };
 
   return (
-    <html lang={lang} className={`${fredoka.variable} ${nunito.variable} h-full antialiased`}>
+    <html lang={lang} className={`${fredoka.variable} ${nunito.variable} ${dancingScript.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col">
         <script
           type="application/ld+json"

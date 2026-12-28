@@ -13,6 +13,24 @@ const variants: Record<Variant, string> = {
 export const buttonClass = (variant: Variant = "solid", extra = "") =>
   `inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-display text-base font-semibold shadow-soft transition duration-200 hover:-translate-y-0.5 hover:shadow-lift active:translate-y-0 ${variants[variant]} ${extra}`;
 
+/**
+ * Renders a heading string, setting words wrapped in asterisks in the handwritten accent font:
+ * "Momentos dulces, hechos con *amor*." Text is rendered by React (escaped), never as HTML.
+ */
+export function Accented({ text }: { text: string }) {
+  return text
+    .split(/\*([^*]+)\*/)
+    .map((part, i) =>
+      i % 2 === 1 ? (
+        <span key={i} className="accent">
+          {part}
+        </span>
+      ) : (
+        part
+      ),
+    );
+}
+
 export function Eyebrow({ children, className = "" }: { children: ReactNode; className?: string }) {
   return (
     <p
@@ -33,10 +51,10 @@ export function SectionHeading({
   subtitle?: string;
 }) {
   return (
-    <div className="mx-auto max-w-2xl text-center">
+    <div className="reveal mx-auto max-w-2xl text-center">
       {eyebrow && <Eyebrow className="mb-4">{eyebrow}</Eyebrow>}
-      <h2 className="font-display text-4xl font-bold tracking-tight text-cocoa sm:text-5xl">
-        {title}
+      <h2 className="font-display text-4xl font-bold tracking-tight text-balance text-cocoa sm:text-5xl">
+        <Accented text={title} />
       </h2>
       {subtitle && <p className="mt-4 text-lg text-cocoa-soft">{subtitle}</p>}
     </div>
