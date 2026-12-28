@@ -48,7 +48,7 @@ export const products: Product[] = [
     inquiry: "custom",
   },
   {
-    // From the bakery's Instagram post of 2026-02-17. TODO(Nandy): confirm it's on the menu.
+    // Regular menu item (confirmed by Nandy, 2026-12-28).
     slug: "volteado-de-pina",
     category: "cakes",
     name: { es: "Pastel Volteado de Piña", en: "Pineapple Upside-Down Cake" },

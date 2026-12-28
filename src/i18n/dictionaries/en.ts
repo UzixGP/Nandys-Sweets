@@ -43,6 +43,7 @@ export const en: Dictionary = {
       "Tres leches",
       "Chocoflan",
       "Mosaico de gelatina",
+      "Pineapple upside-down",
       "Homemade",
     ],
   },

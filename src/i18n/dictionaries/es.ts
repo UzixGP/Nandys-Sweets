@@ -42,6 +42,7 @@ export const es = {
       "Tres leches",
       "Chocoflan",
       "Mosaico de gelatina",
+      "Volteado de piña",
       "Hechos en casa",
     ],
   },
